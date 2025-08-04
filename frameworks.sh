@@ -1,7 +1,7 @@
 #!/bin/bash 
 
 
-pip install torch torchvision torch_geometric cmake tqdm  
+pip install torch torchvision torch_geometric cmake tqdm  transformers
 
 python3 -m pip install 'tensorflow[and-cuda]'
 
